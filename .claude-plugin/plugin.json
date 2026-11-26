@@ -1,0 +1,5 @@
+{
+  "name": "cheloassistant",
+  "version": "0.1.0",
+  "description": "A personal ticket-to-branch assistant for Claude Code: it reads a project's Claude context, then runs specialist agents under the control of your own session."
+}

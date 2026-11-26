@@ -1,0 +1,12 @@
+{
+  "name": "cheloassistant-marketplace",
+  "owner": { "name": "mateofalco0" },
+  "description": "The cheloassistant plugin for Claude Code.",
+  "plugins": [
+    {
+      "name": "cheloassistant",
+      "source": "./",
+      "description": "A personal ticket-to-branch assistant: it reads a project's Claude context, then runs specialist agents under the control of your own session."
+    }
+  ]
+}
